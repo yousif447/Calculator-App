@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>Calculator App</h1>
+        <div id="result-container">
+            <div id="p" readonly></div>
+            <button onclick="removeLast()" id="img">
+                <img src="backspace.png" alt="">
+            </button>
+        </div>
+        <div id="btn-container">
+            <button onclick="clickToAdd(this)">7</button>
+            <button onclick="clickToAdd(this)">8</button>
+            <button onclick="clickToAdd(this)">9</button>
+            <button onclick="clickToAdd(this)" id="multiply">*</button>
+            <button onclick="clickToAdd(this)">4</button>
+            <button onclick="clickToAdd(this)">5</button>
+            <button onclick="clickToAdd(this)">6</button>
+            <button onclick="clickToAdd(this)" id="subtract">-</button>
+            <button onclick="clickToAdd(this)">1</button>
+            <button onclick="clickToAdd(this)">2</button>
+            <button onclick="clickToAdd(this)">3</button>
+            <button onclick="clickToAdd(this)" id="plus">+</button>
+            <button onclick="clickToAdd(this)" id="zero" style="grid-column: span 2;">0</button>
+            <button onclick="clickToAdd(this)" id="dot">.</button>
+            <button onclick="clickToAdd(this)" id="divide">/</button>
+            <button onclick="clickToClear()" id="ac" style="grid-column: span 2;">AC</button>
+            <button onclick="clickToResult()" id="equal" style="grid-column: span 2;">=</button>
+        </div>
+    </div>
+</body>
+</html>
